@@ -3,6 +3,11 @@ coverage:
   paths:
     - coverage.lcov
   acceptable: 65%
+# Limitation: octocov counts lines per file, so the unit tests inside
+# `#[cfg(test)]` modules in `src/**/*.rs` (e.g. src/lib.rs) are counted as code,
+# not as tests. Only `tests/**/*.rs` (integration tests) is counted as test code,
+# so this ratio understates the real test volume. Read it as a lower bound that
+# tracks integration tests only, and use the coverage figures for overall health.
 codeToTestRatio:
   code:
     - "src/**/*.rs"
