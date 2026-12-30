@@ -18,6 +18,22 @@ for error in &errors {
 }
 ```
 
+## Installation
+
+Add `sxd_html` to your `Cargo.toml`. The example below also uses `sxd-xpath` to query the parsed document:
+
+```toml
+[dependencies]
+sxd_html = "0.1"
+sxd-xpath = "0.4"
+```
+
+Or use `cargo add`:
+
+```sh
+cargo add sxd_html sxd-xpath
+```
+
 ## Example
 ```rust
 use sxd_xpath::{nodeset::Node, Context, Error, Factory, Value};
